@@ -11,8 +11,8 @@
     "security"
   ],
   "description": "A Tor SOCKS5 proxy (and optional DNS over Tor) built from the official Tor source with relay support compiled out. Supports obfs4, webtunnel, meek_lite and snowflake bridges to get around ISP or network restrictions. Point any SOCKS5-capable client at <host>:<port>.",
-  "tipi_version": 2,
-  "version": "1.0.2",
+  "tipi_version": 3,
+  "version": "1.0.3",
   "source": "https://github.com/ayushsharma82/tor-socks-proxy",
   "website": "https://www.torproject.org",
   "exposable": false,
@@ -42,5 +42,5 @@
     }
   ],
   "created_at": 1793473153000,
-  "updated_at": 1793483489000
+  "updated_at": 1796707963000
 }
